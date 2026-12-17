@@ -128,6 +128,7 @@ for ax, model, title in [(axs[0], "ising", "(a) Mixed-field Ising, $t=1$"), (axs
     ax.set_xticks(x); ax.set_xticklabels([lbl for _, lbl in KS], fontsize=6.5, rotation=30, ha="right", rotation_mode="anchor")
     ax.set_title(title, loc="left"); ax.grid(axis="x", visible=False)
     ax.set_ylabel("error after 50 PF1 steps")
+axs[0].set_ylim(0, 0.085)  # Reserve space above the bars for the legend.
 axs[0].legend(fontsize=6.5, loc="upper right")
 ax = axs[2]
 for (model, kind, col, lbl) in [("ising", "aligned product", SLOTS[0], "Ising, aligned"), ("heisenberg", "neel", SLOTS[1], "Heisenberg, Néel")]:
